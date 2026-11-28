@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>MT7601UFix</string>
+	<key>CFBundleIdentifier</key><string>@BUNDLE_ID@</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>MT7601UFix</string>
+	<key>CFBundlePackageType</key><string>KEXT</string>
+	<key>CFBundleShortVersionString</key><string>@VERSION@</string>
+	<key>CFBundleVersion</key><string>@VERSION@</string>
+	<key>IOKitPersonalities</key>
+	<dict>
+		<key>MT7601UFix</key>
+		<dict>
+			<key>CFBundleIdentifier</key><string>@BUNDLE_ID@</string>
+			<key>IOClass</key><string>MT7601UFix</string>
+			<key>IOProviderClass</key><string>RT2870USBWirelessDriver</string>
+			<key>IOMatchCategory</key><string>MT7601UFix</string>
+		</dict>
+	</dict>
+	<key>OSBundleLibraries</key>
+	<dict>
+		<key>com.apple.kpi.iokit</key><string>12.0.0</string>
+		<key>com.apple.kpi.libkern</key><string>12.0.0</string>
+		<key>com.apple.kpi.mach</key><string>12.0.0</string>
+	</dict>
+	<key>OSBundleRequired</key><string>Root</string>
+</dict>
+</plist>
